@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz Año Nuevo 2027</title>
+<meta name="description" content="Una ciudad de fiesta, la cuenta regresiva y fuegos artificiales que escriben un saludo de Año Nuevo.">
+<meta name="theme-color" content="#050b12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><g stroke='%23ffc64d' stroke-width='2.400' stroke-linecap='round'><path d='M12 2v6M12 16v6M2 12h6M16 12h6M5 5l4 4M15 15l4 4M19 5l-4 4M9 15l-4 4'/></g></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&display=swap">
+<link rel="stylesheet" href="estilos.css?v=2">
+</head>
+<body>
+<main>
+  <canvas id="cielo" role="img" aria-label="Ciudad de noche con fuegos artificiales que escriben el saludo"></canvas>
+  <h1>Feliz Año Nuevo 2027</h1>
+  <div id="portada">
+    <p id="invita">Ven a recibir el 2027</p>
+    <p id="falta"></p>
+    <button id="abrir" type="button">Empezar la fiesta</button>
+  </div>
+  <p id="pista">Toca el cielo para lanzar fuegos artificiales</p>
+  <div class="mandos">
+    <button id="pausa" type="button" aria-label="Pausar"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="s" d="M8 5l11 7-11 7z"/></svg></button>
+    <button id="otra" type="button">Ver otra vez</button>
+    <button id="musica" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.500 20 2v13.500a3 3 0 1 1-2-2.800V7l-7 1.600v9.900a3 3 0 1 1-2-2.800z"/></svg><span>Poner música</span></button>
+  </div>
+</main>
+<script src="fiesta.js?v=3"></script>
+<script src="sonido.js?v=4"></script>
+</body>
+</html>
